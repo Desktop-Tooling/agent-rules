@@ -14,6 +14,11 @@ This org owns OS-level desktop utilities (Explorer, shell extensions, theming, l
 
 Shared changes: PR `dev-centr/agent-rules`. Org-only: commit here.
 
+## Distribution & installers
+
+- This org belongs to the owned **org-umbrella** (`general/org-umbrella.md` in `dev-centr/agent-rules`) and adopts the house defaults in `general/creator.md`: build app installers with **Ibex** (`dev-centr/ibex-install-builder`, `installer.kdl`) rather than hand-written bespoke installer scripts.
+- Shippable desktop apps and CLIs automatically configure **both** **WinGet** (`vedantmgoyal9/winget-releaser@v2` + initial `microsoft/winget-pkgs` PR via `gh`) and **Homebrew** (`Desktop-Tooling/homebrew-tap` `Formula/*.rb` updated in CI from `SHA256SUMS`); requesting either auto-includes the other (`general/winget-submission.md`).
+
 ## Docs template
 
 - `DOCS_TEMPLATE`: https://github.com/dev-centr/agent-rules/blob/main/templates/docs-default.md
